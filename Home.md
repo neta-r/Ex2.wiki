@@ -1,1 +1,39 @@
-Welcome to the Ex2 wiki!
+This projects has two parts:
+
+## PART ONE
+ This part is an illustration of an directed weighted graph.
+
+The graph is implemented by 5 main sections:
+* The [Node](https://github.com/neta-r/Ex2.wiki.git) section which signifies a single node.
+The section also has an inner class of an geographic location.
+* The edge section which signifies a single edge between two nodes.
+* The graph section which implements and shows the graph Data structure which all nodes are based in.
+* The graph algorithms section in which the graph uses to perform the various tasks.
+* Juint tests.
+
+> Located in the api folder.
+
+
+To check out the classes click here:
+**להשלים**
+
+## PART TWO
+This part is an implementaion of the Pokemon Game.
+
+### Game related classes:
+* The arena class that is communicating with the server.
+* The agent class.
+* The pokemon class.
+* The container class- a class that conatins a comination of an agent, a pokemon and the distance between them.
+* The Ex2 class that manages the game.
+
+### Design related classes:
+* The section of the popUp Screen.
+* The section of the game frame.
+* The section of the game panel.
+* The section of the score frame.
+
+> Located in the gameClient folder.
+
+To check out the classes click here:
+**להשלים**
