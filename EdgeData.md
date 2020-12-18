@@ -7,6 +7,6 @@
 * double _w_ which represents the weight of the edge
 * String _info_ which helps algorithms in the graph
 
-##Functions:
+## Functions:
 *_equals_ and _hashCode_ are being overriden in order to compare between the diffrent edges and to be used in graph algorithms
 * _getters_ and _setters_ for every field of the edge
