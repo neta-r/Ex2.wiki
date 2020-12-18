@@ -1,4 +1,3 @@
-**Welcome to the Pokemon Game wiki!**
 
 This projects has two parts:
 
