@@ -14,5 +14,17 @@
 
 ## Functions:
 * A regular constructor.
-* An override of the equals and hashCode and compareTo function- allowing to compare to vertices based on their weight, location and list of neighbors. Will be used later on DWGraph_DS.
-* getter and setters. to _key_ , _loc_ , _weight_ , _info_ , _tag_ , _isVis_ , _pred_
+* An override of the equals, hashCode and compareTo functions- allowing to compare to vertices based on their weight, location and list of neighbors. Will be used later on DWGraph_DS.
+* Getter and setters. to _key_ , _loc_ , _weight_ , _info_ , _tag_ , _isVis_ , _pred_
+
+## Inner Class:
+### GeoLocation
+
+> Implemets geo_location.
+### Data Structor & Fields:
+* A double _x,y,z_ represents the location on a 3D graph.
+ 
+### Functions:
+* An override of the equals and hashCode functions- allowing to compare to locations based on their x,y,z.
+* Getter and setters. to _x_, _y_, _z_.
+* Distance which returns the distance between the currenct location anda given location.
