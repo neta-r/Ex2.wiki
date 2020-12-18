@@ -1,9 +1,11 @@
 # NodeData
 > Implemets node_data and Comparable.
 
-## Data Structor & fileds:
+## Data Structor & Fields:
+* An int _key_ which represents the uniq key of the vertex.
+* An int _tag_ to be used freely.
 * A GeoLocation _loc_ which represents the geographical location of the vertex in the graph.
-* A String _info_.
+* A String _info_ to be used freely.
 * A double _weight_ which represents the weight of the node.
 * A boolean _isVis_ which represents whether or not the vertex has been visited in the Tarjan's algorithm.
 * A NodeData _pred_ which represents predecessor (father) node.
@@ -12,5 +14,5 @@
 
 ## Functions:
 * A regular constructor.
-* An override of the equals function- allowing to compare to vertices based on their weight, location and list of neighbors. Will be used later on DWGraph_DS.
-* 
+* An override of the equals and hashCode and compareTo function- allowing to compare to vertices based on their weight, location and list of neighbors. Will be used later on DWGraph_DS.
+* getter and setters. to _key_ , _loc_ , _weight_ , _info_ , _tag_ , _isVis_ , _pred_
