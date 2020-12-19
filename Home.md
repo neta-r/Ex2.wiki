@@ -6,9 +6,9 @@ This projects has two parts:
  This part is an illustration of an directed weighted graph.
 
 The graph is implemented by 5 main sections:
-* The [Node](NodeData) section which signifies a single node.
+* The [Node](Vertex) section which signifies a single node.
 The section also has an inner class of an geographic location.
-* The [edge](EdgeData) section which signifies a single edge between two nodes.
+* The [edge](Edge) section which signifies a single edge between two nodes.
 * The [graph](Graph) section which implements and shows the graph Data structure which all nodes are based in.
 * The [graph Algorithms](Graph's%20Algorithms) section in which the graph uses to perform the various tasks.
 * Juint tests.
@@ -30,9 +30,9 @@ This part is an implementaion of the Pokemon Game.
 * The Ex2 class that manages the game.
 
 ### Design related classes:
-* The section of the [popUp](popUp) Screen.
-* The section of the [game frame](MyFrame).
+* The section of the [popUp](Pop%20Up%20Frame) Screen.
+* The section of the [game frame](Frame).
 * The section of the [game panel](Game%20Panel).
-* The section of the [score](scores) frame.
+* The section of the [score](Score%20Frame) frame.
 
 > Located in the gameClient folder.
