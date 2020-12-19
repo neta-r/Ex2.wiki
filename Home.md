@@ -30,12 +30,9 @@ This part is an implementaion of the Pokemon Game.
 * The Ex2 class that manages the game.
 
 ### Design related classes:
-* The section of the popUp Screen.
-* The section of the game frame.
-* The section of the game panel.
-* The section of the score frame.
+* The section of the [popUp](popUp) Screen.
+* The section of the [game frame](MyFrame).
+* The section of the [game panel](Game%20Panel).
+* The section of the [score](scores) frame.
 
 > Located in the gameClient folder.
-
-To check out the classes click here:
-**להשלים**
