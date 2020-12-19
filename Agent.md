@@ -1,4 +1,4 @@
-# Agents
+# CL_Agents
 
 This class represents a single occurence of an agent inside the game.
 
