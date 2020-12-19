@@ -10,7 +10,7 @@ The graph is implemented by 5 main sections:
 The section also has an inner class of an geographic location.
 * The [edge](EdgeData) section which signifies a single edge between two nodes.
 * The [graph](Graph) section which implements and shows the graph Data structure which all nodes are based in.
-* The [graph algorithms][Graph's Algorithms) section in which the graph uses to perform the various tasks.
+* The [graph algorithms](Graph's Algorithms) section in which the graph uses to perform the various tasks.
 * Juint tests.
 
 > Located in the api folder.
