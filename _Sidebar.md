@@ -1,4 +1,4 @@
 # Menu
 * [Home](Home)
-* [Api]
+* Api:
 * * [Vertex](https://github.com/neta-r/Ex2/wiki/Vertex)
