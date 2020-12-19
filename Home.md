@@ -14,6 +14,7 @@ The section also has an inner class of an geographic location.
 * Juint tests.
 
 > Located in the api folder.
+![Package api](https://user-images.githubusercontent.com/69470263/102695028-8a870c80-422d-11eb-93b5-6bce9d005880.png)
 
 
 ## PART TWO
@@ -33,3 +34,4 @@ This part is an implementaion of the Pokemon Game.
 * The section of the [score](Score%20Frame) frame.
 
 > Located in the gameClient folder.
+![Package gameClient](https://user-images.githubusercontent.com/69470263/102695041-9c68af80-422d-11eb-8898-a6fe61abfa47.png)
