@@ -13,3 +13,4 @@
 * A PriorityQueue<Container> _queue_ which represents every combination of pokemon and pokeball there is.
 
 ## Functions:
+* The main fucntion: which initializing the id and scenario number and then starts the game. First checks if there are arguments in the args array if here isn't calls the [popUp](Pop%20Up%20Frame).
