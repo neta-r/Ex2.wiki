@@ -16,9 +16,6 @@ The section also has an inner class of an geographic location.
 > Located in the api folder.
 
 
-To check out the classes click here:
-**להשלים**
-
 ## PART TWO
 This part is an implementaion of the Pokemon Game.
 
