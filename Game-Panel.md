@@ -11,4 +11,7 @@
 ## Functions:
 * A regular constructor.
 * UpdatePanel is the function that set the size of the panel and the graph size according to the given hight and width (uses w2f function of the [arena](Arena))
-*
+* Paint function is the function that draws everything in the graph. in order to divide the work it uses functions such as "drawGraph", "drawPokemons", "drawAgants", "drawInfo".
+* drawNode is the function that draws the vertices in the shape of a circle. Uses the geoLocation of the nodes in the graph and the fillOval function of the JPanel.
+* drawGraph is the function that draws the graph, it goes over _g_'s vertices and edges and calles drawNode and drawEdge functions when needed.
+* 
