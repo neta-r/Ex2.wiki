@@ -1,4 +1,4 @@
-## DWGraph_DS
+# DWGraph_DS
 >Implements directed_weighted_graph
 this class represents the directed weighted graph in the repo
 
