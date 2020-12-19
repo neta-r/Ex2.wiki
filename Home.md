@@ -6,7 +6,7 @@ This projects has two parts:
  This part is an illustration of an directed weighted graph.
 
 The graph is implemented by 5 main sections:
-* The [Node](https://github.com/neta-r/Ex2.wiki.git) section which signifies a single node.
+* The [Node](NodeData) section which signifies a single node.
 The section also has an inner class of an geographic location.
 * The edge section which signifies a single edge between two nodes.
 * The graph section which implements and shows the graph Data structure which all nodes are based in.
