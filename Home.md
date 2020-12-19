@@ -25,7 +25,7 @@ This part is an implementaion of the Pokemon Game.
 ### Game related classes:
 * The [arena](Arena) class that is communicating with the server.
 * The agent class.
-* The pokemon class.
+* The [pokemon](Pokemon) class.
 * The [container](Container) class- a class that conatins a comination of an agent, a pokemon and the distance between them.
 * The Ex2 class that manages the game.
 
