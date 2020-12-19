@@ -38,5 +38,6 @@ Uses a priority queue of all the vertices. pulls each one and go over all of it'
 
 ### JsonDeserializer:
 > Implemets JsonDeserializer.
-The main target of this class is to set the logic to build an object of DWGraph_Algo from a Json file.
 
+The main target of this class is to set the logic to build an object of DWGraph_Algo from a Json file.
+The function is "braking" each elemt by uses the jsonElement.getAsJsonObject.get() function. The function goes over each vertex and each edge and creating it in the relevant constructor. Then connecting the relevant vertices.
