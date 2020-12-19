@@ -18,7 +18,8 @@
 * Load function is the function that allows to load a given Json format graph into a DWGraph_Algo object. The funcion uses the GsonBuilder library to perform- also uses the GraphJsonDesrializeltion class that sets the logic to read from the Json and bulid the object. Check out Aditional section - "JsonDeserializer".
 
 ## Aditional:
-### Tarjan's algorithm: The Tarjan class implemets the Tarjan's algorithms.
+### Tarjan's algorithm: 
+The Tarjan class implemets the Tarjan's algorithms.
 #### Data Structor & Fields:
 * A DWGraph_DS _g_ which represents the graph.
 * int _time_ that sets the time of visiting the vertex.
@@ -31,5 +32,11 @@
 * isConnected function count down the number of components and return true if the number is one.
 * getComponents return the list of components.
  
-### Dijkstra's algorithm
-### JsonDeserializer
+### Dijkstra's algorithm:
+The Dijkstra function implemets the Dijkstra's algorithms.
+Uses a priority queue of all the vertices. pulls each one and go over all of it's neighbors and sets them visited. Saves the distance between them and if it's smaller than other chose this path and mark the pred field.
+
+### JsonDeserializer:
+> Implemets JsonDeserializer.
+The main target of this class is to set the logic to build an object of DWGraph_Algo from a Json file.
+
