@@ -27,7 +27,7 @@ This part is an implementaion of the Pokemon Game.
 * The [agent](Agent) class.
 * The [pokemon](Pokemon) class.
 * The [container](Container) class- a class that conatins a comination of an agent, a pokemon and the distance between them.
-* The Ex2 class that manages the game.
+* The [Ex2](Main) class that manages the game.
 
 ### Design related classes:
 * The section of the [popUp](Pop%20Up%20Frame) Screen.
