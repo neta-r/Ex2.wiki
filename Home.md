@@ -36,3 +36,5 @@ This part is an implementaion of the Pokemon Game.
 > Located in the gameClient folder.
 ![Package gameClient](https://user-images.githubusercontent.com/69470263/102695170-52cc9480-422e-11eb-99e6-da217d792af6.png)
 
+### SCORE TABLE:
+![scoreTable](https://user-images.githubusercontent.com/69470263/102696255-aee6e700-4235-11eb-8bce-ef08692650ef.png)
