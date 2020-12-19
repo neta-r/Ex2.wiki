@@ -14,3 +14,4 @@
 
 ## Functions:
 * The main fucntion: which initializing the id and scenario number and then starts the game. First checks if there are arguments in the args array if here isn't calls the [popUp](Pop%20Up%20Frame).
+* The run function: while the game is still running calls moveAgents function and repaint the _win_. After the game ends calls creat a [_score_](Score%20Frame).
