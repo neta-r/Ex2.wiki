@@ -19,5 +19,5 @@ this class represents the directed weighted graph in the repo
 * _getE_ function returns a collection of edges connected to a given node , if no node is given as a parameter then the function returns a collection of all the edges in the graph.
 * _removeNode_ fuction is used to remove a node from the graph ,delete all the edges connected to it and coming out of it and returns the node
 if the node is not in the graph nothing is being done and null is returned.
-* _removeEdge_ function disconnect between 2 given nodes and returns it , if one of the nodes is null or the edge dosent exist ,nothing is done and returns null , if edge was removed then the number of edges in the graph is reduced
-* _getters_ for the graph's number of nodes, edges and changes in the graoh
+* _removeEdge_ function disconnect between 2 given nodes and returns it , if one of the nodes is null or the edge dosent exist ,nothing is done and returns null , if edge was removed then the number of edges in the graph is reduced.
+* _getters_ for the graph's number of nodes, edges and changes in the graph.
