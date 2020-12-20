@@ -18,3 +18,9 @@
 * * [Game Panel](https://github.com/neta-r/Ex2/wiki/Game%20Panel)
 * * [Pop Up Frame](https://github.com/neta-r/Ex2/wiki/Pop%20Up%20Frame)
 * * [Score Frame](https://github.com/neta-r/Ex2/wiki/Score%20Frame)
+
+* Util related classes:
+* * [point3D](Point3D)
+* * [Range](Range)
+* * [Range2D](Range2D)
+* * [Range2Range](Range2Range)
