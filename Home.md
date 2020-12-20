@@ -36,5 +36,15 @@ This part is an implementaion of the Pokemon Game.
 > Located in the gameClient folder.
 ![Package gameClient](https://user-images.githubusercontent.com/69470263/102695170-52cc9480-422e-11eb-99e6-da217d792af6.png)
 
+### Util related classes:
+* The [point3D](Point3D) class responsible for creating a point in 3 dimensions.
+* The [Range](Range) class responsible for setting minimun and maximum values of the frame in one dimension.
+* The [Range2D](Range2D) class responsible for setting minimun and maximum values of the frame in two dimensions.
+* The [Range2Range](Range2Range) class responsible for setting the point in the frame's range.
+
+> Located in the utilfolder.
+![Package util](https://user-images.githubusercontent.com/69470263/102712771-2ebf9080-42cc-11eb-8dd8-367111127dfb.png)
+
+
 ### SCORE TABLE:
 ![scoreTable](https://user-images.githubusercontent.com/69470263/102696255-aee6e700-4235-11eb-8bce-ef08692650ef.png)
